@@ -3,5 +3,5 @@
 * [events](https://github.com/selflash/ofxSelflash/wiki/events/)
 * [geom](https://github.com/selflash/ofxSelflash/wiki/geom/)
 * [net](https://github.com/selflash/ofxSelflash/wiki/net/) 
-* texts
+* [texts](https://github.com/selflash/ofxSelflash/wiki/texts/)
 * ui
