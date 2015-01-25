@@ -22,6 +22,25 @@
     void priority(ofEventOrder value);
  
 ### display/MovieClip ###
+            MovieClip(int maxFrameNum = 1);
+            ~MovieClip();
+            
+            int totalFrames();
+            int currentFrame();
+            
+            void addFrameObject(int frameNum, DisplayObject* child);
+            
+            //virtual void addFrameSequence(string dirPath, string fileName, int numOfDigits, string fileExtension, int numOfFiles);
+            //virtual void addFrame(ofImage& image);
+            //virtual void addFrame(unsigned char* pixels, int w, int h, int imageType);
+            
+            void play();
+            void stop();
+            void gotoAndPlay(int frameNum);
+            void gotoAndStop(int frameNum);
+            void nextFrame();
+            void prevFrame();
+
 ### display/Sprite ###
     void update();  
     void draw();
