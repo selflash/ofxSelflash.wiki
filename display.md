@@ -1,6 +1,4 @@
-* display/Stage  
-
-### ブロックレベル ###
+### display/Stage ###
     static Stage* instance()  
     static void clear() 
 
