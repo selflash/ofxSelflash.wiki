@@ -1,6 +1,6 @@
 [HOME](https://github.com/selflash/ofxSelflash/wiki/)
 * [display](https://github.com/selflash/ofxSelflash/wiki/flash-display/)
-* [flash.events]
+* [flash.events](https://github.com/selflash/ofxSelflash/wiki/events/)
 * flash.geom
 * flash.net 
 * flash.texts
