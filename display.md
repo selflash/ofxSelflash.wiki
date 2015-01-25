@@ -3,7 +3,7 @@
     static void clear() 
 
  
-* display/MovieClip
+### display/MovieClip ###
 * display/Sprite
 * display/DisplayObjectContainer
 * display/InteractiveObject
