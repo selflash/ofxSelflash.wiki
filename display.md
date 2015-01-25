@@ -18,41 +18,36 @@
  
 ### display/MovieClip ###
 ### display/Sprite ###
-
-            virtual void update();
-            virtual void draw();
+    void update();  
+    void draw();  
+    float width();
+    void width(float value);  
+    float height();
+    void height(float value);
+        
+    float scaleX();
+    void scaleX(float value);
             
-            virtual float width();
-            virtual void width(float value);
-            
-            virtual float height();
-            virtual void height(float value);
+    float scaleY();
+    void scaleY(float value);
         
-            virtual float scaleX();
-            virtual void scaleX(float value);
-            
-            virtual float scaleY();
-            virtual void scaleY(float value);
+    float alpha();
+    void alpha(float value);
         
-            virtual float alpha();
-            virtual void alpha(float value);
+    Graphics* graphics();
         
-            virtual Graphics* graphics();
+    //TODO
+    Sprite* client;
+    Sprite* _hitArea;
+    Sprite* hitArea();
+    void hitArea(Sprite* value);
         
-            //TODO
-            Sprite* client;
-            Sprite* _hitArea;
-            Sprite* hitArea();
-            void hitArea(Sprite* value);
+    bool hitTestPoint(float x, float y, bool shapeFlag = false);
         
-            virtual bool hitTestPoint(float x, float y, bool shapeFlag = false);
-        
-            virtual void useHandCursor(bool value);
-            virtual bool useHandCursor();
-            
-            //void startDrag(bool lockCenter = false, Rectangle bounds = NULL);
-            virtual void startDrag(bool lockCenter = false, Rectangle* bounds = NULL);
-            virtual void stopDrag();
+    void useHandCursor(bool value);
+    bool useHandCursor();  
+    void startDrag(bool lockCenter = false, Rectangle* bounds = NULL);
+    void stopDrag();
 
 ### display/DisplayObjectContainer ###
 ### display/InteractiveObject ###
