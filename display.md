@@ -1,4 +1,7 @@
-* display/Stage
+* display/Stage  
+static Stage* instance()  
+static void clear()  
+
 * display/MovieClip
 * display/Sprite
 * display/DisplayObjectContainer
