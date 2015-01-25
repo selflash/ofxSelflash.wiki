@@ -55,63 +55,63 @@
     void stopDrag();
 
 ### display/DisplayObjectContainer ###
-            virtual void update();
-            virtual void draw();
+            void update();
+            void draw();
             
             bool mouseChildren();
             void mouseChildren(bool value);
             int numChildren();
-            virtual bool contains(DisplayObject* child);
+            bool contains(DisplayObject* child);
             
-            virtual DisplayObject* stage();
-            virtual void stage(DisplayObject* value);
+            DisplayObject* stage();
+            void stage(DisplayObject* value);
             
-            virtual DisplayObject* addChild(DisplayObject* child);
-            virtual DisplayObject* addChild(DisplayObject* child, int x, int y);
-            virtual DisplayObject* addChildAt(DisplayObject* child, int index);
-            virtual DisplayObject* removeChild(DisplayObject* child);
-            virtual DisplayObject* removeChildAt(int index);
-            virtual void removeAllChildren();
+            DisplayObject* addChild(DisplayObject* child);
+            DisplayObject* addChild(DisplayObject* child, int x, int y);
+            DisplayObject* addChildAt(DisplayObject* child, int index);
+            DisplayObject* removeChild(DisplayObject* child);
+            DisplayObject* removeChildAt(int index);
+            void removeAllChildren();
             
-            virtual DisplayObject* getChildAt(int index);
-            virtual DisplayObject* getChildByName(std::string name);
-            virtual int getChildIndex(DisplayObject* child);
-            virtual std::vector<DisplayObject*> getObjectsUnderPoint(ofPoint point);
+            DisplayObject* getChildAt(int index);
+            DisplayObject* getChildByName(std::string name);
+            int getChildIndex(DisplayObject* child);
+            std::vector<DisplayObject*> getObjectsUnderPoint(ofPoint point);
             
-            virtual void setChildIndex(DisplayObject* child, int index);
-            virtual void swapChildren(DisplayObject* child1, DisplayObject* child2);
-            virtual void swapChildrenAt(int index1, int index2);
+            void setChildIndex(DisplayObject* child, int index);
+            void swapChildren(DisplayObject* child1, DisplayObject* child2);
+            void swapChildrenAt(int index1, int index2);
 
 ### display/InteractiveObject ###
-            virtual void drop(ofDragInfo& info);
+            void drop(ofDragInfo& info);
 
-            virtual bool mouseEnabled();
-            virtual void mouseEnabled(bool value);
+            bool mouseEnabled();
+            void mouseEnabled(bool value);
             
-            virtual bool buttonMode();
-            virtual void buttonMode(bool value);
+            bool buttonMode();
+            void buttonMode(bool value);
             
-            virtual bool doubleClickEnabled();
-            virtual void doubleClickEnabled(bool value);
+            bool doubleClickEnabled();
+            void doubleClickEnabled(bool value);
             
-            virtual bool mouseUpOutside();
-            virtual void mouseUpOutside(bool value);
+            bool mouseUpOutside();
+            void mouseUpOutside(bool value);
             
-            virtual bool isMouseOver();
-            virtual bool isRollOver();
-            virtual bool isMouseDown();
-            virtual bool isFocus();
+            bool isMouseOver();
+            bool isRollOver();
+            bool isMouseDown();
+            bool isFocus();
 
 ### display/BitmapData ###
-            virtual void setup();
-            virtual void update();
+            void setup();
+            void update();
             
             bool transparent();
             
-            virtual float width();
-            virtual void width(float value);
-            virtual float height();
-            virtual void height(float value);
+            float width();
+            void width(float value);
+            float height();
+            void height(float value);
             
             //void applyFilter(BitmapData* sourceBitmapData, Rectangle* sourceRect, ofPoint* destPoint, BitmapFilter filter);
             
@@ -150,7 +150,7 @@
             Bitmap(ofFbo* fboImage);
             ~Bitmap();
             
-            virtual void draw();
+            void draw();
             //virtual ofTexture& getTextureReference();
 
 ### display/Graphics ###
@@ -184,98 +184,97 @@
             Shape();
             ~Shape();
         
-            virtual void update();
-            virtual void draw();
+            void update();
+            void draw();
             
-            virtual float alpha();
-            virtual void alpha(float value);
+            float alpha();
+            void alpha(float value);
 ### display/DisplayObject ###
-            virtual void setup();
-            virtual void update();
-            virtual void draw();
+            void setup();
+            void update();
+            void draw();
             
-            virtual std::string name();
-            virtual void name(std::string value);
+            string name();
+            void name(std::string value);
             
-            virtual DisplayObject* stage();
-            virtual void stage(DisplayObject* value);
+            DisplayObject* stage();
+            void stage(DisplayObject* value);
             
-            virtual DisplayObject* parent();
-            virtual void parent(DisplayObject* value);
+            DisplayObject* parent();
+            void parent(DisplayObject* value);
             
-            virtual DisplayObject* mask();
-            virtual void mask(DisplayObject* value);
+            DisplayObject* mask();
+            void mask(DisplayObject* value);
         
-            virtual float x();
-            virtual void x(float value);
+            float x();
+            void x(float value);
             
-            virtual float y();
-            virtual void y(float value);
+            float y();
+            void y(float value);
             
-            virtual float z();
-            virtual void z(float value);
+            float z();
+            void z(float value);
         
-            virtual float width();
-            virtual void width(float value);
+            float width();
+            void width(float value);
             
-            virtual float height();
-            virtual void height(float value);
+            float height();
+            void height(float value);
         
             //const float& scale();
             //void scale(float value);
             
-            virtual float scaleX();
-            virtual void scaleX(float value);
+            float scaleX();
+            void scaleX(float value);
             
-            virtual float scaleY();
-            virtual void scaleY(float value);
+            float scaleY();
+            void scaleY(float value);
             
-            virtual float scaleZ();
-            virtual void scaleZ(float value);
+            float scaleZ();
+            void scaleZ(float value);
         
-            virtual float rotation();
-            virtual void rotation(float value);
+            float rotation();
+            void rotation(float value);
             
-            virtual float rotationX();
-            virtual void rotationX(float value);
+            float rotationX();
+            void rotationX(float value);
             
-            virtual float rotationY();
-            virtual void rotationY(float value);
+            float rotationY();
+            void rotationY(float value);
             
-            virtual float rotationZ();
-            virtual void rotationZ(float value);
+            float rotationZ();
+            void rotationZ(float value);
         
-            virtual float alpha();
-            virtual void alpha(float value);
+            float alpha();
+            void alpha(float value);
             //const float& compoundAlpha();
             
-            virtual bool visible();
-            virtual void visible(bool value);
+            bool visible();
+            void visible(bool value);
             
-            virtual int blendMode();
-            virtual void blendMode(int value);
+            int blendMode();
+            void blendMode(int value);
             
-            virtual int level();
-            virtual void level(int value);
+            int level();
+            void level(int value);
             
-            virtual const Matrix& matrix();
-            virtual void matrix(const Matrix& mat);
+            const Matrix& matrix();
+            void matrix(const Matrix& mat);
             
-            virtual const Matrix& concatenatedMatrix();
+            const Matrix& concatenatedMatrix();
             
-            virtual Rectangle getRect(DisplayObject* targetCoordinateSpace);
+            Rectangle getRect(DisplayObject* targetCoordinateSpace);
             
-            virtual bool hitTestObject(DisplayObject* obj);
+            bool hitTestObject(DisplayObject* obj);
+            bool hitTestPoint(float x, float y, bool shapeFlag = false);
             
-            virtual bool hitTestPoint(float x, float y, bool shapeFlag = false);
+            ofPoint	globalToLocal(const ofPoint& point);
             
-            virtual ofPoint	globalToLocal(const ofPoint& point);
+            ofPoint	globalToLocal3D(const ofPoint& point);
             
-            virtual ofPoint	globalToLocal3D(const ofPoint& point);
+            ofPoint	local3DToGlobal(const ofPoint& point);
             
-            virtual ofPoint	local3DToGlobal(const ofPoint& point);
-            
-            virtual ofPoint	localToGlobal(const ofPoint& point);
+            ofPoint	localToGlobal(const ofPoint& point);
             
             //	TODO :: cacheAsBitmap - maybe this can be an FBO?
             //	TODO :: transform :: http://livedocs.adobe.com/flex/3/langref/flash/geom/Transform.html
