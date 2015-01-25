@@ -1,0 +1,11 @@
+* display/Stage.h
+* display/MovieClip.h
+* display/Sprite.h
+* display/DisplayObjectContainer.h
+* display/InteractiveObject.h
+* display/BitmapData.h
+* display/Bitmap.h
+* display/Graphics.h
+* display/Shape.h
+* display/DisplayObject.h
+* display/BlendMode.h
