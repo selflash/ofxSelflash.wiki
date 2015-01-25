@@ -1,6 +1,14 @@
 * display/Stage  
     static Stage* instance()  
-    static void clear()  
+    static void clear() 
+
+### ブロックレベル ###
+    function f () {
+        alert(0);  /* 先頭に4文字のスペース、
+                      もしくはタブを挿入します */
+    }
+
+ 
 * display/MovieClip
 * display/Sprite
 * display/DisplayObjectContainer
