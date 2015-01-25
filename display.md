@@ -1,7 +1,5 @@
 * display/Stage  
- 
-    static Stage* instance()  
- 
+    static Stage* instance()
 static void clear()  
 
 * display/MovieClip
