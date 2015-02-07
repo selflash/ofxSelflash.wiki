@@ -1,148 +1,17 @@
 ### [display/Stage](https://github.com/selflash/ofxSelflash/wiki/Stage) ###
 
+### [display/MovieClip](https://github.com/selflash/ofxSelflash/wiki/MovieClip) ###
  
-### display/MovieClip ###
-    MovieClip(int maxFrameNum = 1)
-    ~MovieClip()
+### [display/Sprite](https://github.com/selflash/ofxSelflash/wiki/Sprite) ###
 
-    int totalFrames()
-    int currentFrame()
+### [display/DisplayObjectContainer](https://github.com/selflash/ofxSelflash/wiki/DisplayObjectContainer) ###
 
-    void addFrameObject(int frameNum, DisplayObject* child)
+### [display/InteractiveObject](https://github.com/selflash/ofxSelflash/wiki/InteractiveObject) ###
 
-    void addFrameSequence(string dirPath, string fileName, int numOfDigits, string fileExtension, int numOfFiles)
-    void addFrame(ofImage& image)
-    void addFrame(unsigned char* pixels, int w, int h, int imageType)
+### [display/BitmapData](https://github.com/selflash/ofxSelflash/wiki/BitmapData) ###
 
-    void play()
-    void stop()
-    void gotoAndPlay(int frameNum)
-    void gotoAndStop(int frameNum)
-    void nextFrame()
-    void prevFrame()
 
-### display/Sprite ###
-    Sprite()
-    ~Sprite()
 
-    void update()
-    void draw()
-
-    float width()
-    void width(float value)
-    float height()
-    void height(float value)
-        
-    float scaleX()
-    void scaleX(float value)
-    float scaleY()
-    void scaleY(float value)
-        
-    float alpha()
-    void alpha(float value)
-        
-    Graphics* graphics()
-        
-    //TODO
-    Sprite* hitArea()
-    void hitArea(Sprite* value)
-        
-    bool hitTestPoint(float x, float y, bool shapeFlag = false)
-        
-    void useHandCursor(bool value)
-    bool useHandCursor()
-    void startDrag(bool lockCenter = false, Rectangle* bounds = NULL)
-    void stopDrag()
-
-### display/DisplayObjectContainer ###
-    void update()
-    void draw()
-            
-    bool mouseChildren()
-    void mouseChildren(bool value)
-    int numChildren()
-    bool contains(DisplayObject* child)
-    
-    DisplayObject* stage()
-    void stage(DisplayObject* value)
-    
-    DisplayObject* addChild(DisplayObject* child)
-    DisplayObject* addChild(DisplayObject* child, int x, int y)
-    DisplayObject* addChildAt(DisplayObject* child, int index)
-    DisplayObject* removeChild(DisplayObject* child)
-    DisplayObject* removeChildAt(int index)
-    void removeAllChildren()
-    
-    DisplayObject* getChildAt(int index)
-    DisplayObject* getChildByName(string name)
-    int getChildIndex(DisplayObject* child)
-    vector<DisplayObject*> getObjectsUnderPoint(ofPoint point)
-    
-    void setChildIndex(DisplayObject* child, int index)
-    void swapChildren(DisplayObject* child1, DisplayObject* child2)
-    void swapChildrenAt(int index1, int index2)
-
-### display/InteractiveObject ###
-    void drop(ofDragInfo& info)
-
-    bool mouseEnabled()
-    void mouseEnabled(bool value)
-    
-    bool buttonMode()
-    void buttonMode(bool value)
-    
-    bool doubleClickEnabled()
-    void doubleClickEnabled(bool value)
-    
-    bool mouseUpOutside()
-    void mouseUpOutside(bool value)
-    
-    bool isMouseOver()
-    bool isRollOver()
-    bool isMouseDown()
-    bool isFocus()
-
-### display/BitmapData ###
-    void setup()
-    void update()
-    
-    bool transparent()
-    
-    float width()
-    void width(float value)
-    float height()
-    void height(float value)
-    
-    //void applyFilter(BitmapData* sourceBitmapData, Rectangle* sourceRect, ofPoint* destPoint, BitmapFilter filter)
-    
-    BitmapData clone()
-    
-    //Object compare(BitmapData* otherBItmapData)
-    
-    //copyChannel()
-    
-    //copyPixels()
-    
-    void dispose()
-    
-    //void draw(IBitmapDrawable source, Matrix matrix = NULL, ColorTransform colorTransform = NULL, string blendMode = NULL, Rectangle* clipRect = NULL, bool smoothing = false)
-    
-    void draw(ofImage& source)
-    
-    void fillRect(Rectangle rect, int color)
-    
-    void floodFill(int x, int y, int color)
-    
-    //Rectangle* generateFilterRect(Rectangle* sourceRect, BitmapFilter filter)
-    
-    int getPixel(int x, int y)
-    int getPixel32(int x, int y)
-    
-    //ByteArray getPixels(Rectangle* rect)
-    
-    //void setPixel(int x, int y, int color)
-    
-    //hitTest()
 
 ### display/Bitmap ###
     Bitmap(BitmapData* bitmapData, string pixelSnapping = "auto", bool smoothing = false)
