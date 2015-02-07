@@ -1,8 +1,8 @@
 ### core/Object ###
-            bool debug();
-            void debug(bool value);
+    bool debug();
+    void debug(bool value);
             
-            int typeID();
+    int typeID();
             
             virtual int no();
             virtual void no(int value);
