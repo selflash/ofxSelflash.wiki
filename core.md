@@ -1,4 +1,7 @@
 ### core/Object ###
+    Object();
+    ~Object();
+
     bool debug()
     void debug(bool value)
             
