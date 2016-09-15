@@ -10,6 +10,10 @@
 
 + [ui/Slider](https://github.com/selflash/ofxSelflash/wiki/Slider)
 
++ [ui/Vec2Slider](https://github.com/selflash/ofxSelflash/wiki/Vec2Slider)
+
++ [ui/Vec3Slider](https://github.com/selflash/ofxSelflash/wiki/Vec3Slider)
+
 + [ui/RangeSlider](https://github.com/selflash/ofxSelflash/wiki/RangeSlider)
 
 + [ui/ColorSlider](https://github.com/selflash/ofxSelflash/wiki/ColorSlider)
@@ -20,7 +24,9 @@
 
 + [ui/Pad3D](https://github.com/selflash/ofxSelflash/wiki/Pad3D)
 
-+ [ui/Joystick](https://github.com/selflash/ofxSelflash/wiki/Joystick)
++ [ui/Joystick1D](https://github.com/selflash/ofxSelflash/wiki/Joystick1D)
+
++ [ui/Joystick2D](https://github.com/selflash/ofxSelflash/wiki/Joystick2D)
 
 + [ui/ScrollKit](https://github.com/selflash/ofxSelflash/wiki/ScrollKit)
 
